@@ -9,20 +9,15 @@ Deployed on Vercel; the file path *is* the URL.
 main.css  main.js          shared by every page
 fonts/    inter-variable.woff2
 images/   favicon.svg  og-image.png  adrien-michaud.jpg
-images/logos/            company and project marks
-images/projects/         screenshots — see "Project card visuals"
+images/logos/            company and school marks
 robots.txt  sitemap.xml  vercel.json
 
 en/                        English site
   index.html
-  blog/index.html          + one file per article
   blog/post-template.html.template
-  projects/*.html
   privacy/rappel.html
 fr/                        French site — same tree, mirrored
   index.html
-  blog/index.html
-  projects/*.html
   privacy/rappel.html
 ```
 
@@ -85,71 +80,12 @@ attribute renames it on the way out, so the visitor gets
 Keep it to one page. The layout is tuned so it just fits; adding a paragraph
 will silently push a nearly-empty second page, which reads as a mistake.
 
-## Project card visuals
+## Logos
 
-Marks live in `images/logos/`, screenshots in `images/projects/`. The split is
-what it looks like: a logo identifies an organisation and is reused wherever
-that organisation appears, a screenshot belongs to one page.
-
-A card in the Projects section opens with `.project-logo`, a 64px square badge
-above the title. The box is square and fixed rather than sized to each image,
-so every mark sits on the same baseline down the grid; `object-fit: contain`
-protects any that is not exactly 1:1.
-
-An entry in the Experience timeline carries its company mark under the date,
-via `.timeline-logo`. Those are wide wordmarks rather than square badges, so
-there the fixed dimension is **height** — matching their widths would set them
-at wildly different visual weights down the timeline. Two logo classes, two
-rules, because the two sets of source images genuinely differ in shape.
-
-Guichet Unique and GuMobile deliberately share one mark. GuMobile *is* that
-platform's app, and a badge of its own would have implied a separate product.
-Nemo Wifi has no logo — freewifi.ne.ch publishes none of its own, only partner
-logos and two banner JPGs.
-
-Screenshots live on the project pages, not the cards, where there is room to
-show them at a size worth looking at:
-
-- `.screen-gallery` — a scrolling row of phone screens. It scrolls rather than
-  shrinks, because screens squeezed to fit a narrow viewport are unreadable.
-- `.shot-figure` — a full-width screenshot of a web page, with a caption.
-
-`.project-media` and its three fillings (`.project-device`, `.project-appicon`,
-`.project-shot`) are the earlier full-bleed 16:9 card band. Nothing uses them
-today; they are kept because they solve a real problem — one fixed ratio for
-sources of mismatched shape — if a card ever carries an image again.
-
-### Where the store assets came from
-
-```sh
-curl -s "https://itunes.apple.com/lookup?id=1449990570&country=ch"   # Guichet unique
-curl -s "https://itunes.apple.com/lookup?id=1215309614&country=ch"   # Nemo News
-```
-
-The CDN re-renders any artwork URL at a chosen width and format — swap a
-trailing `/392x696bb.jpg` for `/800x0w.webp`.
-
-**Do not trust the lookup API for screenshots.** It reports `screenshotUrls: []`
-for Nemo News, in every device class. That is the API being wrong: the store
-page carries eight iPhone screenshots. Scrape the page instead and pull the
-`PurpleSource` artwork templates out of its embedded JSON.
-
-Both apps' screenshots are marketing assets rather than raw captures — a
-coloured backdrop, a headline burnt into the image, a device frame. All three
-are cropped away, along with the fake iOS status bar; the committed files are
-the screen interior only. The two apps use different templates, so detect the
-frame rather than reusing coordinates: find the bounding box of the dark bezel,
-then scan inward from its centre lines for the first non-dark pixel.
-
-Only screenshots whose content has actually been looked at belong here. Alt
-text written for an unopened image is a guess, and a screen reader cannot tell
-the difference.
-
-### Rights
-
-The logos and store screenshots belong to the clients who published them
-(`sellerName: Etat de Neuchatel`). They illustrate work actually done on those
-products; they are not presented as this site's own.
+Marks live in `images/logos/`. An entry in the Experience timeline or an
+Education card carries its organisation's mark via `.timeline-logo`. Those are
+wide wordmarks, so the fixed dimension is **height** — matching their widths
+would set them at wildly different visual weights down the timeline.
 
 ## Adding a blog post
 

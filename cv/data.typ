@@ -24,30 +24,22 @@
       other: "Autre",
     ),
     profile: [
-      Je développe des applications web et mobiles en .NET pour des institutions
-      publiques suisses — Blazor côté web, .NET MAUI côté mobile. J'ai construit le
-      système d'inscription au vote électronique du canton de Neuchâtel
-      (plus de 7~100 inscrits) ; j'assure la maintenance et l'amélioration de l'application
-      GuMobile (≈~35~000 téléchargements) et de la plateforme FreeWifi, plusieurs
-      milliers de connexions sur environ 300 points d'accès.
+      Je développe des applications web et mobiles en .NET — Blazor côté web,
+      .NET MAUI côté mobile — avec Angular et PHP quand les systèmes en place
+      le demandent.
     ],
     jobs: (
       (
         org: "Arcantel SA", role: "Développeur logiciel", place: "Neuchâtel, Suisse",
         dates: "Mars 2024 — aujourd'hui",
-        lead: [Applications web et mobiles pour le Service informatique de l'entité
-               neuchâteloise (SIEN), l'entreprise de transports TransN et le Tribunal
-               Arbitral du Sport.],
+        lead: [Applications web et mobiles en C\# : Blazor côté web, .NET MAUI côté
+               mobile.],
         bullets: (
-          [Services d'inscription des citoyens au vote électronique cantonal —
-           plus de 7~100 inscriptions depuis l'ouverture en juin 2026.],
-          [Plateforme de signalement du harcèlement de rue, livrée pour la Police
-           neuchâteloise.],
-          [Connexion SwissID et AGOV dans l'application mobile Guichet Unique
-           (≈~35~000 téléchargements), via un serveur de fédération d'identité
-           OpenID Connect.],
-          [Plateforme de jurisprudence du TAS/CAS en .NET et Angular ;
-           expérimentations de gouvernance blockchain avec NEDAO.],
+          [Applications métier web en .NET et Blazor, du schéma de base de données
+           à l'interface.],
+          [Applications mobiles iOS et Android en .NET MAUI, jusqu'à la publication
+           sur l'App Store et Google Play.],
+          [Authentification OpenID Connect et fédération d'identité.],
         ),
         tech: "C# · .NET · Blazor · MAUI · Angular · PHP · SQL Server · TeamCity · Fastlane",
       ),
@@ -62,9 +54,8 @@
         org: "Axeo System", role: "Développeur full stack (deux stages)", place: "Lyon, France",
         dates: "2020 — 2022",
         lead: [Juillet–décembre 2020 : composants Vue.js et recherche plein texte sur
-               Elasticsearch. Septembre 2021 – mars 2022 : refonte du site de la
-               Mutuelle Générale de Prévoyance en Vue.js et reprise d'une partie de
-               son API PHP.],
+               Elasticsearch. Septembre 2021 – mars 2022 : refonte d'un site en
+               Vue.js et reprise d'une partie de son API PHP.],
         bullets: (), tech: "Vue.js · Elasticsearch · PHP",
       ),
     ),
@@ -113,27 +104,21 @@
       other: "Other",
     ),
     profile: [
-      I build web and mobile applications in .NET for Swiss public institutions —
-      Blazor on the web, .NET MAUI on mobile. I built the registration system for the
-      canton of Neuchâtel's electronic voting (more than 7,100 registrations); I maintain and
-      improve the GuMobile app (≈~35,000 downloads) and the FreeWifi platform,
-      several thousand connections across some 300 access points.
+      I build web and mobile applications in .NET — Blazor on the web, .NET MAUI
+      on mobile — with Angular and PHP where the existing systems call for it.
     ],
     jobs: (
       (
         org: "Arcantel SA", role: "Software Developer", place: "Neuchâtel, Switzerland",
         dates: "March 2024 — present",
-        lead: [Web and mobile applications for the Neuchâtel public IT service
-               (SIEN), the public transport operator TransN and the Court of
-               Arbitration for Sport.],
+        lead: [Web and mobile applications in C\#: Blazor on the web, .NET MAUI on
+               mobile.],
         bullets: (
-          [Citizen registration services for cantonal electronic voting — more than
-           7,100 registrations since they opened in June 2026.],
-          [Street harassment reporting platform, delivered for the Neuchâtel Police.],
-          [SwissID and AGOV sign-in in the Guichet Unique mobile app (≈~35,000
-           downloads), through an OpenID Connect identity federation server.],
-          [TAS/CAS jurisprudence platform in .NET and Angular; blockchain governance
-           experiments with NEDAO.],
+          [Line-of-business web applications in .NET and Blazor, from database
+           schema to interface.],
+          [iOS and Android apps in .NET MAUI, through to release on the App Store
+           and Google Play.],
+          [OpenID Connect authentication and identity federation.],
         ),
         tech: "C# · .NET · Blazor · MAUI · Angular · PHP · SQL Server · TeamCity · Fastlane",
       ),
@@ -148,9 +133,8 @@
         org: "Axeo System", role: "Full Stack Developer (two internships)", place: "Lyon, France",
         dates: "2020 — 2022",
         lead: [July–December 2020: Vue.js components and a full-text search over
-               Elasticsearch. September 2021 – March 2022: redesign of the Mutuelle
-               Générale de Prévoyance site in Vue.js, and rework of parts of its
-               PHP API.],
+               Elasticsearch. September 2021 – March 2022: redesign of a site in
+               Vue.js, and rework of parts of its PHP API.],
         bullets: (), tech: "Vue.js · Elasticsearch · PHP",
       ),
     ),

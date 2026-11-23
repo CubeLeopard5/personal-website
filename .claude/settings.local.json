@@ -3,7 +3,21 @@
     "allow": [
       "WebSearch",
       "WebFetch(domain:www.tas-cas.org)",
-      "WebFetch(domain:freewifi.ne.ch)"
+      "WebFetch(domain:freewifi.ne.ch)",
+      "PowerShell(ken list *)",
+      "PowerShell(ken *)",
+      "Bash(ken --project 2564cdc2-e671-45f6-ba54-431814a5a041 update 2 --desc -)",
+      "Bash(ken --project 2564cdc2-e671-45f6-ba54-431814a5a041 update 3 --desc -)",
+      "Bash(ken --project 2564cdc2-e671-45f6-ba54-431814a5a041 update 5 --desc -)",
+      "Bash(ken --project 2564cdc2-e671-45f6-ba54-431814a5a041 move 5 --to review)",
+      "Bash(ken --project 2564cdc2-e671-45f6-ba54-431814a5a041 list)",
+      "Bash(curl *)",
+      "Bash(python *)",
+      "PowerShell(ken --project $PROJ add \"Optimiser le chargement des Google Fonts \\(requetes bloquantes\\)\" --desc \"PageSpeed : la feuille de styles Google Fonts \\(Inter\\) dans le <head> bloque le rendu \\(~1,78s economisables en mobile\\). Pistes : auto-heberger Inter \\(woff2 + @font-face local\\), ou ajouter preload + font-display:swap. Impacte les 9 pages \\(lien identique dans chaque <head>\\).\" --who Claude)",
+      "PowerShell(ken --project $PROJ add \"Corriger les contrastes et l'accessibilite \\(audit PageSpeed\\)\" --desc \"Suite a l'audit PSi du site live.\" --who Claude)",
+      "PowerShell($PROJ='2564cdc2-e671-45f6-ba54-431814a5a041')",
+      "Bash(ken --project 2564cdc2-e671-45f6-ba54-431814a5a041 update 7 --desc -)",
+      "Bash(ken --project 2564cdc2-e671-45f6-ba54-431814a5a041 move 7 --to review)"
     ]
   }
 }
