@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A worm in Windows servers, one security hole after another, Apple and Microsoft down: here's the list, and how to tell what was serious, what wasn't and what matters to you.">
+    <meta name="keywords" content="Cybersecurity, NemesIIS, PHP2Shell, ASP.NET, IIS, PHP, CERT-FR, outages, artificial intelligence">
+    <meta name="author" content="Adrien Michaud">
+    <title>NemesIIS, PHP2Shell, outages: the big tech flaws of late 2026 | Adrien Michaud</title>
+    <link rel="preload" href="../../fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../main.css">
+    <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
+    <link rel="canonical" href="https://www.michaud-developpement-informatique.fr/en/blog/security-flaws-and-outages-2026.html">
+    <link rel="alternate" hreflang="en" href="https://www.michaud-developpement-informatique.fr/en/blog/security-flaws-and-outages-2026.html">
+    <link rel="alternate" hreflang="fr" href="https://www.michaud-developpement-informatique.fr/fr/blog/security-flaws-and-outages-2026.html">
+    <link rel="alternate" hreflang="x-default" href="https://www.michaud-developpement-informatique.fr/en/blog/security-flaws-and-outages-2026.html">
+
+    <!-- Open Graph / social sharing -->
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Adrien Michaud">
+    <meta property="og:title" content="Flaws and outages: tech's wild end to 2026">
+    <meta property="og:description" content="A worm in Windows servers, one security hole after another, Apple and Microsoft down: here's the list, and how to tell what was serious, what wasn't and what matters to you.">
+    <meta property="og:url" content="https://www.michaud-developpement-informatique.fr/en/blog/security-flaws-and-outages-2026.html">
+    <meta property="og:image" content="https://www.michaud-developpement-informatique.fr/images/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="fr_CH">
+    <meta property="article:published_time" content="2026-12-30">
+    <meta property="article:author" content="Adrien Michaud">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Flaws and outages: tech's wild end to 2026">
+    <meta name="twitter:description" content="A worm in Windows servers, one security hole after another, Apple and Microsoft down: here's the list, and how to tell what was serious, what wasn't and what matters to you.">
+    <meta name="twitter:image" content="https://www.michaud-developpement-informatique.fr/images/og-image.png">
+
+    <!-- Structured data (inert JSON-LD, not executed JavaScript) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Flaws and outages: tech's wild end to 2026",
+      "description": "A worm in Windows servers, one security hole after another, Apple and Microsoft down: here's the list, and how to tell what was serious, what wasn't and what matters to you.",
+      "datePublished": "2026-12-30",
+      "author": { "@type": "Person", "name": "Adrien Michaud", "url": "https://www.michaud-developpement-informatique.fr/en/" },
+      "publisher": { "@type": "Person", "name": "Adrien Michaud" },
+      "image": "https://www.michaud-developpement-informatique.fr/images/og-image.png",
+      "mainEntityOfPage": "https://www.michaud-developpement-informatique.fr/en/blog/security-flaws-and-outages-2026.html"
+    }
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="nav-brand">AM</a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="../index.html#about" class="nav-link">About</a></li>
+                <li><a href="../index.html#experience" class="nav-link">Experience</a></li>
+                <li><a href="../index.html#education" class="nav-link">Education</a></li>
+                <li><a href="../index.html#skills" class="nav-link">Skills</a></li>
+                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+                <li><a href="index.html" class="nav-link">Blog</a></li>
+                <li class="nav-lang"><a href="../../fr/blog/security-flaws-and-outages-2026.html" class="nav-link" hreflang="fr" lang="fr">FR</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Blog Post Header -->
+    <header class="blog-post-header">
+        <div class="container">
+            <h1 class="blog-post-title">Flaws and outages: tech's wild end to 2026</h1>
+            <div class="blog-post-meta">
+                <span class="blog-date">December 30, 2026</span>
+                <div class="blog-tags">
+                    <span class="blog-tag">Security</span>
+                    <span class="blog-tag">Outages</span>
+                    <span class="blog-tag">AI</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Blog Post Content -->
+    <main class="blog-post-content">
+        <div class="container">
+            <a href="index.html" class="blog-back-link">← Back to Blog</a>
+
+            <p class="post-lead">A worm in Windows servers, one security hole after another, Apple and Microsoft down: here's the list, and how to tell what was serious, what wasn't and what matters to you.</p>
+
+            <section class="post-keypoints" aria-labelledby="key-points">
+                <h2 id="key-points">Key points</h2>
+                <ul>
+                    <li>From October to December 2026, CERT-FR, the French government team that tracks cyberattacks, issued 13 alerts about software flaws. Eight of them came in December alone.</li>
+                    <li>The one that stood out is called NemesIIS. It affects websites running on Windows, and a piece of malware is using it to hop from server to server all by itself.</li>
+                    <li>The big Microsoft and Apple outages came from their own software. None has been blamed on hackers.</li>
+                    <li>Artificial intelligence (AI) is speeding everything up: it helps people find flaws, and it helps attackers too.</li>
+                    <li>At home, the right move is simple: update. Then restart.</li>
+                </ul>
+            </section>
+
+            <nav class="post-toc" aria-label="Contents">
+                <h2>Contents</h2>
+                <ol>
+                    <li><a href="#list">The list, month by month</a></li>
+                    <li><a href="#nemesiis">NemesIIS, December's big scare</a></li>
+                    <li><a href="#php">PHP2Shell, the day some sites chose to close</a></li>
+                    <li><a href="#outages">Outages with no hacker in sight</a></li>
+                    <li><a href="#why">Why so many at once?</a></li>
+                    <li><a href="#triage">Not everything was that bad</a></li>
+                    <li><a href="#advice">What you can do</a></li>
+                    <li><a href="#unknowns">What we still don't know</a></li>
+                </ol>
+            </nav>
+
+            <h2 id="list">The list, month by month</h2>
+            <p>We kept every software flaw that triggered a <a href="https://www.cert.cyber.gouv.fr/alerte/" target="_blank" rel="noopener">CERT-FR alert</a>, plus the iPhone one, because it affects so many people, and four big outages. Of the 13 alerts, we count ten with confirmed attacks.</p>
+            <h3>October</h3>
+            <ol class="post-timeline">
+                <li>
+                    <p class="post-when">14 October <span class="post-status post-status--attack">Attacks confirmed</span></p>
+                    <p><strong>Ivanti Connect Secure</strong>, a remote access tool for companies. The flaw was already being used in attacks when the <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-013/" target="_blank" rel="noopener">alert</a> came out. Two more were added later.</p>
+                </li>
+                <li>
+                    <p class="post-when">21 October <span class="post-status post-status--attack">Attacks confirmed</span></p>
+                    <p><strong>PHP2Shell</strong>, two flaws in <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-014/" target="_blank" rel="noopener">PHP</a>, the language behind a large share of websites. <a href="#php">More on that below.</a></p>
+                </li>
+            </ol>
+            <h3>November</h3>
+            <ol class="post-timeline">
+                <li>
+                    <p class="post-when">5 November <span class="post-status post-status--attack">Attacks confirmed</span></p>
+                    <p><strong>OpenSSH</strong>, used to connect to a server remotely. You could get in without the right password, but <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-015/" target="_blank" rel="noopener">only on certain Linux systems</a> set up in a very specific way. Four days later it was listed among the <a href="https://www.intruder.io/blog/2026-vulnerability-review" target="_blank" rel="noopener">flaws under attack</a>.</p>
+                </li>
+                <li>
+                    <p class="post-when">12 to 14 November <span class="post-status post-status--outage">Outage</span></p>
+                    <p><strong>Microsoft 365</strong>: Outlook and Teams <a href="https://www.cio.com/article/4263242/the-12-it-outages-that-defined-2026.html" target="_blank" rel="noopener">in trouble all over the world</a>.</p>
+                </li>
+                <li>
+                    <p class="post-when">16 November <span class="post-status post-status--outage">Outage</span></p>
+                    <p><strong>Chase</strong>, the American bank: about two hours of login trouble, <a href="https://www.cio.com/article/4263242/the-12-it-outages-that-defined-2026.html" target="_blank" rel="noopener">caused by a software update</a>.</p>
+                </li>
+                <li>
+                    <p class="post-when">17 November <span class="post-status post-status--outage">Outage</span></p>
+                    <p><strong>Apple</strong>: the App Store, iCloud, Apple Music and Apple Pay <a href="https://www.cio.com/article/4263242/the-12-it-outages-that-defined-2026.html" target="_blank" rel="noopener">down for around ten hours</a>.</p>
+                </li>
+                <li>
+                    <p class="post-when">18 November <span class="post-status">No attack reported</span></p>
+                    <p><strong>Java</strong>, a language widely used in business. The flaw, nicknamed <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/" target="_blank" rel="noopener">java4shell</a>, only works on certain processors.</p>
+                </li>
+                <li>
+                    <p class="post-when">18 November <span class="post-status">No attack reported</span></p>
+                    <p><strong>NGINX</strong>, software that puts websites online. A <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/" target="_blank" rel="noopener">demonstration of the attack</a> was circulating in public.</p>
+                </li>
+            </ol>
+            <h3>December</h3>
+            <ol class="post-timeline">
+                <li>
+                    <p class="post-when">2 December <span class="post-status post-status--attack">Attacks confirmed</span></p>
+                    <p><strong>Mitel</strong>, business phone systems. CERT-FR knows of <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/" target="_blank" rel="noopener">several victims</a> and strongly suspects an automated attack bot.</p>
+                </li>
+                <li>
+                    <p class="post-when">7 December <span class="post-status post-status--attack">Attacks confirmed</span></p>
+                    <p><strong>Microsoft Exchange</strong>, business email. All it takes is <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/" target="_blank" rel="noopener">opening a booby-trapped email</a> in the web version of Outlook.</p>
+                </li>
+                <li>
+                    <p class="post-when">9 December <span class="post-status post-status--attack">Attacks confirmed</span></p>
+                    <p><strong>NemesIIS</strong>, in <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/" target="_blank" rel="noopener">Windows web servers</a>. <a href="#nemesiis">This is the big one.</a></p>
+                </li>
+                <li>
+                    <p class="post-when">9 December <span class="post-status post-status--attack">Attacks confirmed</span></p>
+                    <p><strong>Fortinet</strong>: <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/" target="_blank" rel="noopener">FortiManager and FortiAnalyzer</a>, tools for running and monitoring a network's defences.</p>
+                </li>
+                <li>
+                    <p class="post-when">10 December <span class="post-status post-status--attack">Attacks confirmed</span></p>
+                    <p><strong>Cisco Secure Email Gateway</strong>, which filters company email. The problem was hiding in… <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/" target="_blank" rel="noopener">the spam filter</a>.</p>
+                </li>
+                <li>
+                    <p class="post-when">13 and 14 December <span class="post-status post-status--outage">Outage</span></p>
+                    <p><strong>Azure</strong>, the servers Microsoft rents out to companies. <a href="#outages">A safety check gone wrong.</a></p>
+                </li>
+                <li>
+                    <p class="post-when">17 December <span class="post-status post-status--attack">Attacks confirmed</span></p>
+                    <p><strong>Cisco firewalls</strong> (ASA and FTD), scored 10 out of 10. The fix had been available <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/" target="_blank" rel="noopener">since September</a>. But Cisco, which had known about the attacks since November, only published a dedicated notice <a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee" target="_blank" rel="noopener">on 16 December</a>.</p>
+                </li>
+                <li>
+                    <p class="post-when">18 December <span class="post-status post-status--maybe">Attacks suspected</span></p>
+                    <p><strong>SonicWall SMA 1000</strong>, another remote access tool for companies. The maker mentions <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/" target="_blank" rel="noopener">suspected attempts</a>.</p>
+                </li>
+                <li>
+                    <p class="post-when">21 December <span class="post-status post-status--attack">Attacks confirmed</span></p>
+                    <p><strong>iPhone and iPad</strong>: Apple fixes a flaw <a href="https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">already used in attacks</a>, possibly against <a href="https://www.hackerstorm.com/articles/our-blog/government-regulatory-alerts/weekly-cisa-kev-updates-december-2026-week-4" target="_blank" rel="noopener">specific people</a>.</p>
+                </li>
+                <li>
+                    <p class="post-when">24 December <span class="post-status post-status--attack">Attacks confirmed</span></p>
+                    <p><strong>PaperCut</strong>, which manages office printers. The <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/" target="_blank" rel="noopener">fixed versions</a> only arrived on 29 December.</p>
+                </li>
+            </ol>
+            <p>This list isn't complete. On 16 December alone, CISA, the US cybersecurity agency, added <a href="https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">22 flaws</a> to its list of those really used in attacks. Some dated back to 2022.</p>
+
+            <h2 id="nemesiis">NemesIIS, December's big scare</h2>
+            <p>NemesIIS affects ASP.NET, a Microsoft tool for building websites, when it runs with IIS, the Windows software that puts them online. Its severity score: <a href="https://cert.europa.eu/publications/security-advisories/2026-024/" target="_blank" rel="noopener">9.8 out of 10</a>.</p>
+            <p>Why so high? Because a stranger can get the server to run their own commands, remotely, <a href="https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/" target="_blank" rel="noopener">with no account and without anyone clicking</a> on anything.</p>
+            <p>And it all moved very fast:</p>
+
+            <figure class="post-figure">
+                <figcaption>NemesIIS: two weeks under pressure</figcaption>
+                <ol class="post-timeline">
+                    <li>
+                        <p class="post-when">2 December</p>
+                        <p>Adam Kues, from the company Searchlight Cyber, warns Microsoft.</p>
+                    </li>
+                    <li>
+                        <p class="post-when">8 December</p>
+                        <p>Microsoft releases the patch. No known attacks at that point.</p>
+                    </li>
+                    <li>
+                        <p class="post-when">9 December</p>
+                        <p>The attacks are under way, barely a day after the patch.</p>
+                    </li>
+                    <li>
+                        <p class="post-when">10 December</p>
+                        <p>The security company Huntress counts 3,247 affected servers.</p>
+                    </li>
+                    <li>
+                        <p class="post-when">15 December</p>
+                        <p>It now counts 3,722. Microsoft announces that a worm is on the loose.</p>
+                    </li>
+                </ol>
+                <p class="post-note">Sources: <a href="https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet" target="_blank" rel="noopener">Huntress</a>, <a href="https://cert.europa.eu/publications/security-advisories/2026-024/" target="_blank" rel="noopener">CERT-EU</a>, <a href="https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/" target="_blank" rel="noopener">Microsoft</a>. One Huntress update also mentions a first attack on the 8th.</p>
+            </figure>
+            <h3>How does a worm work?</h3>
+            <p>A worm is malware that copies itself. There's no need for a hacker behind every attack: an infected machine looks for others on the internet, and so on.</p>
+
+            <figure class="post-figure">
+                <figcaption>How a worm spreads</figcaption>
+                <svg class="post-worm" viewBox="0 0 600 220" role="img" aria-label="One infected server contacts three others. Two of them become infected and each contacts two more. The third has been patched: the worm stops there.">
+                    <g class="link">
+                        <path d="M118 110 L282 40 M118 110 L282 110 M118 110 L282 180"/>
+                        <path d="M318 40 L482 25 M318 40 L482 75 M318 110 L482 125 M318 110 L482 175"/>
+                    </g>
+                    <g class="bad">
+                        <rect x="82" y="94" width="36" height="32" rx="5"/>
+                        <rect x="282" y="24" width="36" height="32" rx="5"/>
+                        <rect x="282" y="94" width="36" height="32" rx="5"/>
+                        <rect x="482" y="9" width="36" height="32" rx="5"/>
+                        <rect x="482" y="59" width="36" height="32" rx="5"/>
+                        <rect x="482" y="109" width="36" height="32" rx="5"/>
+                        <rect x="482" y="159" width="36" height="32" rx="5"/>
+                    </g>
+                    <g class="good">
+                        <rect x="282" y="164" width="36" height="32" rx="5"/>
+                        <path d="M291 181 L298 188 L310 173"/>
+                    </g>
+                </svg>
+                <div class="post-steps">
+                    <p>One server is infected.</p>
+                    <p>It looks for others.</p>
+                    <p>Each one starts again.</p>
+                </div>
+                <p class="post-legend"><span class="post-key post-key--bad"></span> Infected <span class="post-key post-key--good"></span> Patched: the worm stops here</p>
+                <p class="post-note">Simplified diagram, not the real number of victims.</p>
+            </figure>
+            <h3>Who was hit?</h3>
+            <p>In the United States, a wave of attacks through this flaw reached <a href="https://www.cio.com/article/4263242/the-12-it-outages-that-defined-2026.html" target="_blank" rel="noopener">dozens of government agencies</a>, including NASA and the Departments of Justice and Energy. The Justice Department says it was an old system, with no major disruption to its services.</p>
+            <p>From 12 December, Huntress also saw <a href="https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet" target="_blank" rel="noopener">ransomware</a> turn up: programs that lock your files and demand money. There were only a few cases, on machines running Windows Server 2012 R2, an old version <a href="https://en.wikipedia.org/wiki/NemesIIS" target="_blank" rel="noopener">left without a patch</a>.</p>
+            <h3>Two more flaws right behind it</h3>
+            <p>On 10 December, Microsoft rushed out a fix for <a href="https://www.itnews.com.au/news/microsoft-rushes-out-second-iis-fix-for-another-exploited-bug-631049" target="_blank" rel="noopener">a second IIS flaw</a>, also already in use by attackers. A third, patched on the 8th, can leak information from the server. CISA listed it among the flaws under attack <a href="https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">on the 16th</a>.</p>
+            <p>And there was a catch: installing the updates isn't enough. You have to <a href="https://www.itnews.com.au/news/microsoft-rushes-out-second-iis-fix-for-another-exploited-bug-631049" target="_blank" rel="noopener">restart the whole server</a>, not just the software that runs the websites.</p>
+
+            <h2 id="php">PHP2Shell, the day some sites chose to close</h2>
+            <p>PHP runs around <a href="https://en.wikipedia.org/wiki/PHP2Shell" target="_blank" rel="noopener">69% of websites</a> whose language is known. So when its makers announced two flaws scored <a href="https://www.php.net/archive/2026.php" target="_blank" rel="noopener">9.2 out of 10</a> on 20 October, with a fix not due until the next day, it caused quite a stir.</p>
+            <p>Some European organisations preferred to <a href="https://en.wikipedia.org/wiki/PHP2Shell" target="_blank" rel="noopener">take their sites down</a> while they waited. Among them: the Dutch government portal, the Finnish government's public web services and the French Interior Ministry's sites.</p>
+            <p>What about attacks? Opinions differed. On 22 October, nine security companies still said they hadn't seen a single one succeed. Yet on the 26th, CISA listed both flaws among those <a href="https://en.wikipedia.org/wiki/PHP2Shell" target="_blank" rel="noopener">really being used</a>. The security company Intruder sums it up: the danger is real, but the attack is <a href="https://www.intruder.io/blog/2026-vulnerability-review" target="_blank" rel="noopener">hard to pull off</a>.</p>
+            <p>Then came round two on 17 December, with <a href="https://cyberiris.fr/blog/failles-php-decembre-2026/" target="_blank" rel="noopener">15 flaws fixed</a>, five of them scored <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/" target="_blank" rel="noopener">9.2 or 9.3</a>. This time, the worst ones only affect <a href="https://www.php.net/archive/2026.php" target="_blank" rel="noopener">unusual setups</a>, according to the PHP team. A day later, no attacks were known, though how-to code was already going around.</p>
+
+            <h2 id="outages">Outages with no hacker in sight</h2>
+            <p>You don't need a villain for everything to stop. The Azure outage on 13 and 14 December is the best example. Microsoft has <a href="https://azure.status.microsoft/en-us/status/history/" target="_blank" rel="noopener">explained what happened</a>:</p>
+
+            <figure class="post-figure">
+                <figcaption>The Azure outage, step by step</figcaption>
+                <ol class="post-flow">
+                    <li>Microsoft runs a security check on its own machines.</li>
+                    <li>The check wakes up a bug that had been hiding there since the service was created.</li>
+                    <li>The program that manages the storage servers crashes on some of them. Azure then takes those servers offline, as it is designed to do.</li>
+                    <li>The services that need that data stall in turn.</li>
+                </ol>
+            </figure>
+            <p>In all, 57 Azure regions were affected, but never more than 10% of the storage machines in any one region. Almost all the data was accessible again after 11 hours. Getting fully back to normal took about 18 and a half hours. The permanent fix is due in April 2027. Microsoft says it found no sign of foul play.</p>
+            <p>Bad luck: on 14 December, another bug disrupted Azure in Western Europe for about five hours. It came from a <a href="https://azure.status.microsoft/en-us/status/history/" target="_blank" rel="noopener">recent update</a>.</p>
+            <p>November had already been a rough month, <a href="https://www.cio.com/article/4263242/the-12-it-outages-that-defined-2026.html" target="_blank" rel="noopener">as CIO magazine recounts</a>:</p>
+            <ul>
+                <li><strong>Microsoft 365:</strong> because of a defect, some network servers stopped responding under certain traffic conditions.</li>
+                <li><strong>Chase:</strong> a software update.</li>
+                <li><strong>Apple:</strong> an internal update, with no further details. Even the Apple Stores couldn't take payments.</li>
+            </ul>
+            <p>Two other big incidents this autumn weren't software bugs. On 13 November, US flights were grounded after a router was installed and a fibre-optic line failed. In October, services hosted by Google in the UK went down because of a power cut.</p>
+
+            <h2 id="why">Why so many at once?</h2>
+            <p>First, because far more flaws are being found than before.</p>
+
+            <figure class="post-figure">
+                <figcaption>New flaws published per day, on average</figcaption>
+                <div class="post-bars">
+                    <span>2025</span>
+                    <span class="post-track"><span class="post-bar post-bar--past" style="--share: 0.406"></span> 132</span>
+                    <span>2026</span>
+                    <span class="post-track"><span class="post-bar" style="--share: 1"></span> 325</span>
+                </div>
+                <p class="post-note">Source: the global CVE database, quoted by the <a href="https://www.bacs.admin.ch/fr/26-ki-agenten-2-fr" target="_blank" rel="noopener">Swiss Federal Office for Cybersecurity</a>.</p>
+            </figure>
+            <p>Don't panic: most of them are <a href="https://www.bacs.admin.ch/dam/fr/sd-web/ZISQRQyrpXjS/20261216_Bericht_Cyberbedrohung-KI-FR.pdf" target="_blank" rel="noopener">low risk</a>. But it's a lot of work. In October, Microsoft fixed <a href="https://www.rapid7.com/blog/post/em-patch-tuesday-october-2026/" target="_blank" rel="noopener">1,413 flaws</a> in one go. Just one was already being used by attackers.</p>
+            <h3>AI helps find the flaws…</h3>
+            <p>October's PHP flaws were found by a researcher, Ryan Austin, <a href="https://en.wikipedia.org/wiki/PHP2Shell" target="_blank" rel="noopener">with help from an OpenAI model</a>. The company Wiz also found them on its own. For NemesIIS, Searchlight Cyber also says it <a href="https://www.slcyber.io/research/nemesiis-writeup" target="_blank" rel="noopener">leaned heavily on AI</a>, while adding that a human had to guide it.</p>
+            <h3>… and helps attack them</h3>
+            <p>Microsoft spotted a tool called ARTEX in <a href="https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/" target="_blank" rel="noopener">many of the attacks on NemesIIS</a>. The idea: you give a goal to AI agents, programs that carry out one action after another by themselves, and they work out the rest. The tool is <a href="https://www.bacs.admin.ch/dam/fr/sd-web/ZISQRQyrpXjS/20261216_Bericht_Cyberbedrohung-KI-FR.pdf" target="_blank" rel="noopener">free and open to anyone</a>.</p>
+            <p>These agents don't invent new techniques. They do what hackers already do, but <a href="https://www.bacs.admin.ch/dam/fr/sd-web/ZISQRQyrpXjS/20261216_Bericht_Cyberbedrohung-KI-FR.pdf" target="_blank" rel="noopener">at top speed and for next to nothing</a>.</p>
+
+            <h2 id="triage">Not everything was that bad</h2>
+            <p>A catchy nickname doesn't mean the sky is falling. That's the point Intruder makes in its <a href="https://www.intruder.io/blog/2026-vulnerability-review" target="_blank" rel="noopener">review of the year</a>. Worth knowing: the company itself sells tools for detecting flaws.</p>
+            <ul>
+                <li><strong>NemesIIS:</strong> the alarm was justified. Intruder says no bug had had this much impact for many years.</li>
+                <li><strong>OpenSSH:</strong> worth checking if you run the type of Linux concerned, but no reason to cancel your weekend.</li>
+                <li><strong>NGINX:</strong> each attempt would mean sending around 128 GB of data, according to an estimate by the company Rapid7.</li>
+            </ul>
+            <p>Another number that puts things in perspective: of 35,364 flaws published in the first half of 2026, 85 were on the US list of flaws under attack by July. That's 0.24%.</p>
+            <p>Not everyone agrees on the trend. The Swiss cybersecurity office says the number of critical flaws is going up. Joe Slowik, from the company Dataminr, thinks the number that need urgent action is <a href="https://techbytes.app/posts/the-outages-are-just-getting-started/" target="_blank" rel="noopener">fairly stable</a>. They may not be counting the same thing.</p>
+
+            <h2 id="advice">What you can do</h2>
+            <h3>At home</h3>
+            <ul>
+                <li>Update your iPhone or iPad: you need <a href="https://www.hackerstorm.com/articles/our-blog/government-regulatory-alerts/weekly-cisa-kev-updates-december-2026-week-4" target="_blank" rel="noopener">version 27.3.1</a> or later.</li>
+                <li>On your computer, install the updates, then do a proper restart.</li>
+                <li>Turn on <a href="https://www.bacs.admin.ch/fr/26-ki-agenten-2-fr" target="_blank" rel="noopener">two-factor authentication</a>, the extra code on top of your password.</li>
+                <li>Be wary of emails, texts and calls you weren't expecting.</li>
+            </ul>
+            <h3>If you have a website</h3>
+            <p>If it uses PHP, ask your hosting company which version. The fixed versions are <a href="https://www.php.net/archive/2026.php" target="_blank" rel="noopener">8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1</a>, or anything newer.</p>
+            <h3>If you run a small business</h3>
+            <p>List everything that can be reached from the internet: website, remote access, email, printers. Unplug what you no longer use. For the rest, critical patches come first. In Switzerland, you can report an attack at <a href="https://report.ncsc.admin.ch/" target="_blank" rel="noopener">report.ncsc.admin.ch</a>.</p>
+
+            <h2 id="unknowns">What we still don't know</h2>
+            <ul>
+                <li><strong>How far the worm has spread.</strong> Microsoft confirms it exists, but we found no figure for how many machines it has infected.</li>
+                <li><strong>Who is behind it.</strong> Huntress isn't pointing the finger at anyone.</li>
+                <li><strong>How many US victims there are.</strong> CIO says "dozens" of agencies, <a href="https://en.wikipedia.org/wiki/NemesIIS" target="_blank" rel="noopener">Wikipedia</a> says 90, quoting the news agency Reuters. We couldn't open the original article.</li>
+                <li><strong>How easy the attack is.</strong> Intruder says a single request is enough against NemesIIS. CERT-FR relays an analysis that lists <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/" target="_blank" rel="noopener">several conditions</a>.</li>
+                <li><strong>When Exchange will be fixed.</strong> On 25 December, the patch was <a href="https://sintinella.corsica/blog/correctifs-a-appliquer-2026-12-25/" target="_blank" rel="noopener">still pending</a>. Until then, a temporary protection switches itself on.</li>
+                <li><strong>How much is really down to AI.</strong> The Swiss cybersecurity office <a href="https://www.bacs.admin.ch/dam/fr/sd-web/ZISQRQyrpXjS/20261216_Bericht_Cyberbedrohung-KI-FR.pdf" target="_blank" rel="noopener">doesn't systematically record</a> whether an attack used it. It can only say that some of them did.</li>
+            </ul>
+
+            <section class="post-sources">
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.cert.cyber.gouv.fr/alerte/" target="_blank" rel="noopener">CERT-FR, list of alerts</a>, and alerts 013 to 025 of 2026 (in French)</li>
+                    <li><a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/" target="_blank" rel="noopener">CERT-FR, notice on PHP, 17 December 2026</a> (in French)</li>
+                    <li><a href="https://cert.europa.eu/publications/security-advisories/2026-024/" target="_blank" rel="noopener">CERT-EU, advisory on the Microsoft IIS flaws</a></li>
+                    <li><a href="https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/" target="_blank" rel="noopener">Microsoft, analysis of the NemesIIS attacks</a></li>
+                    <li><a href="https://azure.status.microsoft/en-us/status/history/" target="_blank" rel="noopener">Microsoft, Azure outage history</a></li>
+                    <li><a href="https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet" target="_blank" rel="noopener">Huntress, tracking the NemesIIS attacks</a></li>
+                    <li><a href="https://www.slcyber.io/research/nemesiis-writeup" target="_blank" rel="noopener">Searchlight Cyber, how NemesIIS was found</a></li>
+                    <li><a href="https://www.itnews.com.au/news/microsoft-rushes-out-second-iis-fix-for-another-exploited-bug-631049" target="_blank" rel="noopener">iTnews, second emergency fix for IIS</a></li>
+                    <li>CISA, lists of flaws under attack, <a href="https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">16 December</a> and <a href="https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">22 December 2026</a></li>
+                    <li>Swiss Federal Office for Cybersecurity, <a href="https://www.bacs.admin.ch/fr/26-ki-agenten-2-fr" target="_blank" rel="noopener">alert</a> and <a href="https://www.bacs.admin.ch/dam/fr/sd-web/ZISQRQyrpXjS/20261216_Bericht_Cyberbedrohung-KI-FR.pdf" target="_blank" rel="noopener">report of 16 December 2026</a> (in French)</li>
+                    <li><a href="https://www.php.net/archive/2026.php" target="_blank" rel="noopener">PHP, official announcements for 2026</a></li>
+                    <li><a href="https://www.intruder.io/blog/2026-vulnerability-review" target="_blank" rel="noopener">Intruder, critical review of the flaws of 2026</a></li>
+                    <li><a href="https://www.rapid7.com/blog/post/em-patch-tuesday-october-2026/" target="_blank" rel="noopener">Rapid7, Microsoft's October 2026 updates</a></li>
+                    <li><a href="https://www.cio.com/article/4263242/the-12-it-outages-that-defined-2026.html" target="_blank" rel="noopener">CIO, the 12 outages that marked 2026</a></li>
+                    <li><a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee" target="_blank" rel="noopener">Le Monde informatique, Cisco firewalls</a> (in French)</li>
+                    <li><a href="https://techbytes.app/posts/the-outages-are-just-getting-started/" target="_blank" rel="noopener">Techbytes, article based on a Wired story</a></li>
+                    <li>Wikipedia, <a href="https://en.wikipedia.org/wiki/PHP2Shell" target="_blank" rel="noopener">PHP2Shell</a> and <a href="https://en.wikipedia.org/wiki/NemesIIS" target="_blank" rel="noopener">NemesIIS</a></li>
+                    <li><a href="https://cyberiris.fr/blog/failles-php-decembre-2026/" target="_blank" rel="noopener">CyberIris, PHP flaws in December</a> (in French)</li>
+                    <li><a href="https://sintinella.corsica/blog/correctifs-a-appliquer-2026-12-25/" target="_blank" rel="noopener">Sintinella, patches to install as of 25 December</a> (in French)</li>
+                    <li><a href="https://www.hackerstorm.com/articles/our-blog/government-regulatory-alerts/weekly-cisa-kev-updates-december-2026-week-4" target="_blank" rel="noopener">Hackerstorm, flaws under attack in late December</a></li>
+                </ul>
+            </section>
+
+            <p class="post-note">Article written with artificial intelligence, then reviewed by a person before publication.</p>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Adrien Michaud. All rights reserved.</p>
+            <p>.NET & Full Stack Developer based in Neuchâtel, Switzerland</p>
+        </div>
+    </footer>
+
+    <script src="../../main.js"></script>
+</body>
+</html>

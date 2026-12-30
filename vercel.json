@@ -11,6 +11,7 @@
     },
     { "source": "/", "destination": "/en/", "permanent": false },
 
+    { "source": "/blog.html", "destination": "/en/blog/", "statusCode": 301 },
     { "source": "/rappel-privacy.html", "destination": "/fr/privacy/rappel.html", "statusCode": 301 },
     { "source": "/og-image.png", "destination": "/images/og-image.png", "statusCode": 301 },
     { "source": "/favicon.svg", "destination": "/images/favicon.svg", "statusCode": 301 }

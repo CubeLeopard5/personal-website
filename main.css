@@ -1519,6 +1519,11 @@ p {
     flex-direction: column;
 }
 
+/* A lone article takes the full row instead of leaving the grid half empty */
+.blog-card:only-child {
+    grid-column: 1 / -1;
+}
+
 .blog-card:hover {
     box-shadow: var(--shadow-md);
     transform: translateY(-5px);
@@ -1555,6 +1560,8 @@ p {
 
 .blog-card-title {
     margin-bottom: 1rem;
+    font-size: 1.5rem;
+    line-height: 1.3;
 }
 
 .blog-card-title a {
@@ -1622,6 +1629,7 @@ p {
     max-width: 900px;
     margin-left: auto;
     margin-right: auto;
+    text-align: center;
 }
 
 .blog-post-meta {
@@ -1718,6 +1726,275 @@ p {
     transform: translateX(-5px);
 }
 
+/* Long-form article components: lead, summary card, contents, dated list,
+   figures. They reuse the card, pill and timeline looks of the home page, but
+   under their own names: .timeline is laid out for the Experience section. */
+.blog-post-content [id] {
+    /* clears the fixed navbar when jumping to a heading */
+    scroll-margin-top: 90px;
+}
+
+.blog-post-content .post-lead {
+    font-size: 1.25rem;
+    line-height: 1.7;
+    color: var(--text-primary);
+}
+
+.post-keypoints {
+    background: var(--background-alt);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    margin-bottom: 2rem;
+}
+
+.blog-post-content .post-keypoints h2,
+.blog-post-content .post-toc h2,
+.blog-post-content .post-sources h2 {
+    margin-top: 0;
+    font-size: 1.4rem;
+}
+
+.blog-post-content .post-keypoints h2 {
+    color: var(--primary-color);
+}
+
+.blog-post-content .post-keypoints ul,
+.blog-post-content .post-toc ol {
+    margin-bottom: 0;
+    padding-left: 1.25rem;
+}
+
+.post-toc {
+    padding: 1.5rem 2rem;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+}
+
+.blog-post-content .post-timeline {
+    position: relative;
+    list-style: none;
+    padding-left: 0;
+}
+
+.post-timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.6rem;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(180deg, var(--primary-color), var(--accent));
+}
+
+.blog-post-content .post-timeline li {
+    position: relative;
+    padding-left: 1.75rem;
+    margin-bottom: 1.25rem;
+}
+
+.post-timeline li::before {
+    content: '';
+    position: absolute;
+    left: -6px;
+    top: 0.45rem;
+    /* the universal reset does not reach pseudo-elements */
+    box-sizing: border-box;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--primary-color);
+    border: 3px solid var(--background);
+}
+
+.blog-post-content .post-timeline p {
+    margin-bottom: 0;
+}
+
+.blog-post-content .post-when {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 0.75rem;
+    color: var(--primary-color);
+    font-size: 0.95rem;
+    font-weight: var(--font-weight-semibold);
+}
+
+/* Same pill as .tag. Every text colour clears WCAG AA 4.5:1 on its own tint,
+   and the label always says in words what the colour suggests. */
+.post-status {
+    padding: 0.15rem 0.7rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: var(--font-weight-medium);
+    line-height: 1.6;
+    background-color: rgba(100, 116, 139, 0.12);
+    color: var(--text-secondary);
+}
+
+.post-status--attack {
+    background-color: rgba(220, 38, 38, 0.1);
+    color: #b91c1c;
+}
+
+.post-status--maybe {
+    background-color: rgba(245, 158, 11, 0.15);
+    color: #92400e;
+}
+
+.post-status--outage {
+    background-color: rgba(118, 75, 162, 0.12);
+    color: #6a3f8f;
+}
+
+.post-figure {
+    margin: 2rem 0;
+    padding: 1.5rem 2rem;
+    background: var(--background);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    box-shadow: var(--shadow-sm);
+}
+
+.post-figure figcaption {
+    margin-bottom: 1.25rem;
+    color: var(--text-primary);
+    font-size: 1.1rem;
+    font-weight: var(--font-weight-semibold);
+}
+
+.blog-post-content .post-note {
+    margin: 1rem 0 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Cause-and-effect steps, joined by arrows */
+.blog-post-content .post-flow {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 0;
+}
+
+.blog-post-content .post-flow li {
+    position: relative;
+    margin-bottom: 0;
+    padding: 0.85rem 1.25rem;
+    background: var(--background-alt);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+.blog-post-content .post-flow li + li {
+    margin-top: 2.25rem;
+}
+
+.post-flow li + li::before {
+    content: '↓';
+    /* second form keeps the arrow out of screen readers where supported */
+    content: '↓' / '';
+    position: absolute;
+    top: -2.15rem;
+    left: 0;
+    width: 100%;
+    color: var(--primary-color);
+    text-align: center;
+}
+
+.post-worm {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.post-worm .link {
+    fill: none;
+    stroke: var(--secondary-color);
+    stroke-width: 2;
+}
+
+.post-worm .bad {
+    fill: #dc2626;
+}
+
+.post-worm .good {
+    fill: var(--background);
+    stroke: var(--primary-color);
+    stroke-width: 3;
+}
+
+.post-steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+    margin-top: 0.75rem;
+    text-align: center;
+}
+
+.blog-post-content .post-steps p,
+.blog-post-content .post-legend {
+    margin-bottom: 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.blog-post-content .post-legend {
+    margin-top: 1.25rem;
+}
+
+.post-key {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border-radius: 3px;
+    vertical-align: -1px;
+}
+
+.post-key--bad {
+    background: #dc2626;
+}
+
+.post-key--good {
+    margin-left: 1rem;
+    border: 2px solid var(--primary-color);
+}
+
+/* Horizontal bars; each one sets --share, its length relative to the longest */
+.post-bars {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.75rem 1rem;
+    align-items: center;
+    color: var(--text-secondary);
+}
+
+.post-track {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: var(--text-primary);
+    font-weight: var(--font-weight-semibold);
+}
+
+.post-bar {
+    width: calc((100% - 3rem) * var(--share));
+    height: 22px;
+    border-radius: 0 6px 6px 0;
+    background: linear-gradient(90deg, var(--primary-color), var(--accent));
+}
+
+.post-bar--past {
+    background: var(--secondary-color);
+}
+
+.post-sources {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--border-color);
+    font-size: 0.95rem;
+}
+
 /* Responsive Blog */
 @media (max-width: 768px) {
     .blog-title {
@@ -1739,6 +2016,12 @@ p {
     .blog-post-meta {
         flex-direction: column;
         gap: 0.5rem;
+    }
+
+    .post-keypoints,
+    .post-toc,
+    .post-figure {
+        padding: 1.25rem;
     }
 }
 

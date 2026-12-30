@@ -14,10 +14,12 @@ robots.txt  sitemap.xml  vercel.json
 
 en/                        English site
   index.html
+  blog/index.html          + one file per article
   blog/post-template.html.template
   privacy/rappel.html
 fr/                        French site — same tree, mirrored
   index.html
+  blog/index.html          + one file per article
   privacy/rappel.html
 ```
 
@@ -33,8 +35,8 @@ be cached by the browser and lock a visitor into one language for good.
 
 ## Translation status
 
-Both trees are fully translated — 9 pages each, all indexable, all listed in
-`sitemap.xml`. No page carries a `noindex`.
+Both trees are fully translated. Every page is indexable and listed in
+`sitemap.xml`, except an article still in draft, which carries a `noindex`.
 
 When you add a page, keep the pair in step: a page that exists in only one
 language breaks the mirror the `hreflang` alternates and the language switcher
@@ -154,5 +156,8 @@ App Store and Play Console for the Rappel app.
 - Include code examples when relevant
 
 The post template supports headings (h2, h3), paragraphs, lists, inline and
-block code, links and images. For syntax highlighting you would need to add
+block code, links and images. Longer pieces can also use the `.post-*` classes
+in `main.css` — lead, summary card, contents, dated list with status pills, and
+figures (steps, bars, inline SVG). `en/blog/security-flaws-and-outages-2026.html`
+uses all of them and is the page to copy from. For syntax highlighting you would need to add
 something like Prism.js or highlight.js — nothing is bundled today.
